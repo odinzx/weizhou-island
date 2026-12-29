@@ -21,10 +21,11 @@
       content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"
     />
     <title>涠洲岛｜火山留下一湾海 · Karma AI Studio</title>
-    <link rel="icon" type="image/svg+xml" href="mark.svg" />
+    <link rel="icon" type="image/svg+xml" href="mark.svg?v=3" />
+    <link rel="apple-touch-icon" sizes="256x256" href="touch-icon.png" />
     <link rel="preload" as="image" href="cover.jpg" fetchpriority="high" />
     <link rel="preload" as="image" href="thumbs.jpg" />
-    <link rel="stylesheet" href="screen.css?v=2" />
+    <link rel="stylesheet" href="screen.css?v=3" />
     <script src="shots.js" defer></script>
     <script src="screen.js?v=2" defer></script>
   </head>
@@ -62,9 +63,12 @@
     </svg>
     <div class="page">
       <header>
-        <a class="studio" href="./" aria-label="回到影片开头"
-          ><img src="mark.svg" width="40" height="34" alt="" />KARMA <span>AI STUDIO</span></a
-        >
+        <a class="studio" href="./" aria-label="KARMA AI STUDIO · 回到影片开头">
+          <picture>
+            <source media="(max-width: 600px)" srcset="studio-small.svg" />
+            <img src="studio.svg" width="183" height="44" alt="KARMA AI STUDIO" />
+          </picture>
+        </a>
         <nav aria-label="项目资料">
           <a
             href="https://github.com/odinzx/weizhou-island/blob/main/docs/PROCESS.md"
@@ -213,6 +217,9 @@
             href="https://github.com/odinzx/weizhou-island/releases/download/v1.0.0/weizhou-workflow.zip"
             title="下载工作流包与四镜练习，约 30 MiB"
             >工作流包 ↓</a
+          >
+          <a href="share.jpg" download="涠洲岛-微信分享图.jpg" title="保存 1080 × 1440 分享图"
+            >分享图 ↓</a
           >
           <a
             href="https://github.com/odinzx/weizhou-island/releases/tag/v1.0.0"
