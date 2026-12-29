@@ -11,7 +11,7 @@ def render():
     lines = [
         "# 36 镜逐镜手记",
         "",
-        "[动态预览](../showcase/film.mp4) · [分镜大图](../showcase/shots.jpg) · [原始数据](../v2/镜头档案.json) · [试镜成本](../v2/试镜账.csv)",
+        "[动态预览](https://odinzx.github.io/weizhou-island/) · [分镜大图](../showcase/shots.jpg) · [原始数据](../v2/镜头档案.json) · [试镜成本](../v2/试镜账.csv)",
         "",
         "按成片先后排列。时间码为分、秒、帧，24 fps，出点不含。试镜的源帧范围则包含末帧。可在本地审片页的网址末尾加 `#S05` 直达鲸背。",
         "",
@@ -39,7 +39,7 @@ def render():
                 "",
                 f"### {num:02}　{s['name']}",
                 "",
-                f"`{stamp(s['start'])} → {stamp(s['end'])}`　{s['end'] - s['start']} 帧　·　{s['method']}",
+                f"`{stamp(s['start'])} → {stamp(s['end'])}`　{s['end'] - s['start']} 帧　·　{s['method']}　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S{num:02})",
                 "",
                 s["note"],
                 "",

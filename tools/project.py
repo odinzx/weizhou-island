@@ -48,6 +48,7 @@ def get_shot(number, include_camera=False):
     nearby = book["shots"][max(0, number - 2) : number + 1]
     record = {
         "shot": shot,
+        "view_url": f"{info['web']}#S{number:02}",
         "fps": book["fps"],
         "seconds": [round(shot[k] / book["fps"], 5) for k in ("start", "end")],
         "neighbors": [{"id": n["id"], "name": n["name"]} for n in nearby if n["id"] != number],

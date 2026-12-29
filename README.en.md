@@ -1,12 +1,14 @@
 # Weizhou Island · A Bay Left by Fire
 
-[简体中文](README.md) · [Watch with sound](showcase/film.mp4) · [36 shot notes](docs/SHOTS.md) · [Downloads](https://github.com/odinzx/weizhou-island/releases/tag/v1.0.0) · [Agent entry](AGENTS.md)
+[简体中文](README.md) · [Watch with sound and browse shots](https://odinzx.github.io/weizhou-island/) · [36 shot notes](docs/SHOTS.md) · [Downloads](https://github.com/odinzx/weizhou-island/releases/tag/v1.0.0) · [Agent entry](AGENTS.md)
 
-[![24-second silent preview. A hill becomes a whale’s back and the brim of a woven hat.](showcase/arc.webp)](showcase/film.mp4)
+[![24-second silent preview. A hill becomes a whale’s back and the brim of a woven hat.](showcase/arc.webp)](https://odinzx.github.io/weizhou-island/)
 
 Follow the arc across the middle of the frame. Watch for the church tower reflected upside down in a drop of dew, then for a tiny carved boat that becomes a vessel on the bay.
 
 A 24-second concept film about Weizhou Island, Beihai, Guangxi, made by Karma AI Studio. Inspired by [zahT3 / China](https://github.com/zahT3/china). The images are artistic reconstructions made with AI, 3D and procedural compositing. We created separate music and sound design.
+
+Jump to [the whale](https://odinzx.github.io/weizhou-island/#S05), [the dewdrop](https://odinzx.github.io/weizhou-island/#S12) or [the final shot](https://odinzx.github.io/weizhou-island/#S36). Switch from 720p to 1080p in the player. [Viewer source](site/README.md).
 
 ## Pick the smallest download that fits
 
@@ -18,7 +20,7 @@ A 24-second concept film about Weizhou Island, Beihai, Guangxi, made by Karma AI
 ## Explore locally
 
 ```sh
-git clone https://github.com/odinzx/weizhou-island.git
+git clone --depth 1 https://github.com/odinzx/weizhou-island.git
 cd weizhou-island
 python3 tools/project.py verify
 python3 tools/project.py shot S05 --camera

@@ -2,6 +2,8 @@
 
 This is a published film and a reusable editing toolkit. Keep the reference cut intact when making another film. All essential commands below run locally. No account, model submission, or network call is required.
 
+[在线放映页](https://odinzx.github.io/weizhou-island/) 的镜头地址为 `https://odinzx.github.io/weizhou-island/#S05`，将 05 改为 01–36 即可。命令 `shot` 返回对应的 `view_url`，便于在审片反馈里给出可点击依据。轻量克隆使用 `git clone --depth 1 https://github.com/odinzx/weizhou-island.git` 即可，无需获取单独的放映分支。
+
 ## 先判断任务
 
 | 目标 | 最小读取范围 | 完成标志 |

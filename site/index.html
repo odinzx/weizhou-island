@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101516" />
+    <meta
+      name="description"
+      content="《涠洲岛》｜火山留下一湾海。24 秒，36 个镜头，一条弧线。在线观影，逐镜查看制作手记、AI 提示词和取帧记录。"
+    />
+    <meta property="og:title" content="涠洲岛｜火山留下一湾海" />
+    <meta
+      property="og:description"
+      content="24 秒，36 个镜头，一条弧线。在线观影和逐镜创作手记，来自 Karma AI Studio。"
+    />
+    <meta property="og:image" content="https://odinzx.github.io/weizhou-island/cover.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"
+    />
+    <title>涠洲岛｜火山留下一湾海 · Karma AI Studio</title>
+    <link rel="icon" type="image/svg+xml" href="mark.svg" />
+    <link rel="stylesheet" href="screen.css" />
+    <link rel="preload" as="image" href="cover.jpg" />
+    <script src="shots.js" defer></script>
+    <script src="screen.js" defer></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="defs">
+      <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="m6 3 15 9-15 9z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7 4v16M17 4v16" /></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V4h6m6 0h6v5M3 15v5h6m6 0h6v-5" /></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24">
+        <path d="M10.5 4 5 9H2v6h3l5.5 5ZM15 9q3 3 0 6m3-10q7 7 0 14" />
+      </symbol>
+      <symbol id="i-mute" viewBox="0 0 24 24">
+        <path d="M10.5 4 5 9H2v6h3l5.5 5ZM15 9l6 6m0-6-6 6" />
+      </symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7" /></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7" /></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M16 5V3H3v13h2" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2" />
+      </symbol>
+      <symbol id="i-arc" viewBox="0 0 24 24">
+        <path d="M2 17Q12 6 22 17M2 11h20" stroke-dasharray="32 2 3 2 3 2 3" />
+      </symbol>
+      <symbol id="i-loop" viewBox="0 0 24 24">
+        <path d="M3 12a6 6 0 0 1 6-6h11l-3-3m3 3-3 3M21 12a6 6 0 0 1-6 6H4l3 3m-3-3 3-3" />
+      </symbol>
+      <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 .5 6" /></symbol>
+    </svg>
+    <div class="page">
+      <header>
+        <a class="studio" href="./" aria-label="回到影片开头"
+          ><img src="mark.svg" width="40" height="34" alt="" />KARMA <span>AI STUDIO</span></a
+        >
+        <nav aria-label="项目资料">
+          <a
+            href="https://github.com/odinzx/weizhou-island/blob/main/docs/PROCESS.md"
+            target="_blank"
+            rel="noopener"
+            >制作手记<svg><use href="#i-out" /></svg
+          ></a>
+          <a href="https://github.com/odinzx/weizhou-island" target="_blank" rel="noopener"
+            >GitHub<svg><use href="#i-out" /></svg
+          ></a>
+        </nav>
+      </header>
+      <main>
+        <h1 class="sr">涠洲岛｜火山留下一湾海</h1>
+        <div class="screening">
+          <div class="player" id="player">
+            <div class="stage" id="stage">
+              <video
+                id="film"
+                playsinline
+                webkit-playsinline
+                controls
+                poster="cover.jpg"
+                preload="metadata"
+                src="film.mp4"
+                aria-label="涠洲岛，24 秒概念短片，含配乐和海浪声，无对白"
+              ></video>
+              <button class="tap" id="tap" aria-label="播放正片">
+                <span class="start"
+                  ><b
+                    ><svg><use id="startLogo" href="#i-play" /></svg></b
+                  ><span id="startText">播放正片</span></span
+                >
+              </button>
+              <div id="guide" hidden><span>50.5%</span></div>
+              <div id="loading" role="status" hidden>加载中…</div>
+              <div class="fault" id="fault" hidden>
+                <p>暂时没能加载影片。</p>
+                <button id="retry">重新加载</button
+                ><a
+                  href="https://github.com/odinzx/weizhou-island/releases/download/v1.0.0/weizhou-1080p.mp4"
+                  >直接下载</a
+                >
+              </div>
+            </div>
+            <div class="controls">
+              <button id="play" aria-label="播放">
+                <svg><use id="playIcon" href="#i-play" /></svg>
+              </button>
+              <span class="mono clock"><span id="now">00:00</span><i>/</i>00:24</span>
+              <input
+                id="progress"
+                aria-label="选择画面"
+                type="range"
+                min="0"
+                max="575"
+                step="1"
+                value="0"
+              />
+              <button id="sound" aria-label="静音">
+                <svg><use id="volumeIcon" href="#i-sound" /></svg>
+              </button>
+              <button class="mono" id="quality" aria-label="切换至 1080p" title="切换清晰度">
+                720p
+              </button>
+              <button id="expand" aria-label="全屏">
+                <svg><use href="#i-expand" /></svg>
+              </button>
+            </div>
+          </div>
+          <aside id="notes" aria-label="影片信息与镜头手记">
+            <section id="intro">
+              <p class="eyebrow mono">WEIZHOU ISLAND</p>
+              <h2>火山留下一湾海</h2>
+              <p class="caption">
+                盯住画面中间那条弧线。它是灯塔下的山脊，是浮出海面的鲸背，转眼又成了渔民头上的斗笠。
+              </p>
+              <div class="filmfacts mono">24 秒<i>/</i>36 镜<i>/</i>广西北海</div>
+              <div class="introButtons">
+                <button id="startNotes">
+                  逐镜看手记<svg><use href="#i-next" /></svg>
+                </button>
+                <button id="shareFilm" aria-label="分享影片">
+                  <svg><use href="#i-share" /></svg>分享
+                </button>
+              </div>
+            </section>
+            <section id="current" hidden>
+              <div class="row">
+                <p class="eyebrow mono"><span id="number">S01</span> <span class="subtle">/ 36</span></p>
+                <div class="pair">
+                  <button id="prev" aria-label="上一镜">
+                    <svg><use href="#i-prev" /></svg></button
+                  ><button id="next" aria-label="下一镜">
+                    <svg><use href="#i-next" /></svg>
+                  </button>
+                </div>
+              </div>
+              <h2 id="name"></h2>
+              <p id="tech" class="mono"></p>
+              <p id="decision" class="caption"></p>
+              <div class="introButtons">
+                <button id="read">
+                  提示词与做法<svg><use href="#i-next" /></svg>
+                </button>
+                <button id="shareShot">
+                  <svg><use href="#i-share" /></svg>分享此镜
+                </button>
+              </div>
+            </section>
+          </aside>
+        </div>
+        <div class="board">
+          <div class="stripHead">
+            <h2>镜头索引 <small class="mono">01 — 36</small></h2>
+            <div class="toggles">
+              <button id="line" aria-pressed="false">
+                <svg><use href="#i-arc" /></svg>弧顶线
+              </button>
+              <button id="loop" aria-pressed="false">
+                <svg><use href="#i-loop" /></svg>单镜循环
+              </button>
+              <button id="reset">
+                <svg><use href="#i-replay" /></svg>从头看
+              </button>
+            </div>
+          </div>
+          <div id="shots" role="group" aria-label="选择任一镜头查看手记"></div>
+          <div class="under">
+            <span>选中画面可看手记与提示词。</span
+            ><span class="keys">← → 切镜　, . 逐帧　空格 播放</span>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <div>
+          <strong>涠洲岛</strong>
+          <p>
+            AI 辅助创作的概念短片，画面经过艺术重构。<br />灵感来自
+            <a href="https://github.com/zahT3/china" target="_blank" rel="noopener">zahT3 的《China》</a
+            >。
+          </p>
+        </div>
+        <div class="links">
+          <a
+            href="https://github.com/odinzx/weizhou-island/releases/tag/v1.0.0"
+            target="_blank"
+            rel="noopener"
+            >素材与工作流 <svg><use href="#i-out" /></svg></a
+          ><a
+            href="https://github.com/odinzx/weizhou-island/blob/main/AGENTS.md"
+            target="_blank"
+            rel="noopener"
+            >Agent 入口 <svg><use href="#i-out" /></svg
+          ></a>
+        </div>
+        <p class="rights">
+          © 2026 Karma AI Studio<br /><a
+            href="https://github.com/odinzx/weizhou-island/blob/main/MEDIA.md"
+            target="_blank"
+            rel="noopener"
+            >素材 CC BY-NC 4.0 · 代码 MIT</a
+          >
+        </p>
+      </footer>
+    </div>
+    <dialog id="detail" aria-labelledby="detailTitle">
+      <div class="dialogTop">
+        <span id="detailLabel" class="eyebrow mono"></span
+        ><button id="close" autofocus aria-label="关闭">
+          <svg><use href="#i-x" /></svg>
+        </button>
+      </div>
+      <article>
+        <div id="detailImage"></div>
+        <h2 id="detailTitle"></h2>
+        <p id="detailText"></p>
+        <div id="prompts"></div>
+        <a id="sourceLink" target="_blank" rel="noopener"
+          >查看完整手记与实现 <svg><use href="#i-out" /></svg
+        ></a>
+      </article>
+    </dialog>
+    <dialog id="manual" aria-label="手动复制">
+      <button id="dismiss" aria-label="关闭">
+        <svg><use href="#i-x" /></svg>
+      </button>
+      <p>选中并复制下方内容</p>
+      <textarea readonly id="copyText"></textarea>
+    </dialog>
+    <div id="notice" role="status" hidden></div>
+    <noscript>开启 JavaScript 即可逐镜查看手记。浏览器可直接播放上方视频。</noscript>
+  </body>
+</html>

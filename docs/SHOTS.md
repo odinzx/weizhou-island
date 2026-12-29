@@ -1,6 +1,6 @@
 # 36 镜逐镜手记
 
-[动态预览](../showcase/film.mp4) · [分镜大图](../showcase/shots.jpg) · [原始数据](../v2/镜头档案.json) · [试镜成本](../v2/试镜账.csv)
+[动态预览](https://odinzx.github.io/weizhou-island/) · [分镜大图](../showcase/shots.jpg) · [原始数据](../v2/镜头档案.json) · [试镜成本](../v2/试镜账.csv)
 
 按成片先后排列。时间码为分、秒、帧，24 fps，出点不含。试镜的源帧范围则包含末帧。可在本地审片页的网址末尾加 `#S05` 直达鲸背。
 
@@ -18,7 +18,7 @@
 
 ### 01　涠洲灯塔 · 晨雾
 
-`00:00:00 → 00:02:09`　57 帧　·　MiniMax H3
+`00:00:00 → 00:02:09`　57 帧　·　MiniMax H3　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S01)
 
 塔顶瞭望台压在日轮前。用前 2 秒多等灯闪一次，让雾层、日轮和飞鸟分开走。后段太阳会顶出画面，提前离场。
 
@@ -39,7 +39,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 02　熔岩 · 地火
 
-`00:02:09 → 00:03:10`　25 帧　·　Kling 4.5 Preview
+`00:02:09 → 00:03:10`　25 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S02)
 
 黑色熔壳要先开裂，再看见下面发亮的熔体。取拱起的开头，避开后段铺满全屏的橙色。
 
@@ -60,7 +60,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 03　浪击玄武岩
 
-`00:03:10 → 00:04:12`　26 帧　·　Kling 4.5 Preview
+`00:03:10 → 00:04:12`　26 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S03)
 
 把浪的起点放在切入几帧之后。石头稳住，白沫从背后翻过来，下一镜才像沉入水下。
 
@@ -81,7 +81,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 04　珊瑚礁与鱼群
 
-`00:04:12 → 00:05:12`　24 帧　·　三维
+`00:04:12 → 00:05:12`　24 帧　·　三维　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S04)
 
 鱼在上层游，珊瑚在下层受光。银鱼近处转身和尾鳍的摆动来自三维序列，水下气泡先于镜头进来。
 
@@ -102,7 +102,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 05　鲸背 · 换气
 
-`00:05:12 → 00:06:14`　26 帧　·　Kling 4.5 Preview
+`00:05:12 → 00:06:14`　26 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S05)
 
 同图对拍。A 的鳍向左移，水膜顺着背部走，出画前仍有一道完整的背。B 下潜更彻底，后段弧顶和鳍分得太远。选 A，留 B 供需要完整下潜的片子使用。
 
@@ -129,7 +129,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 06　木刻 · 摇橹出海
 
-`00:06:14 → 00:07:01`　11 帧　·　静帧与灯光
+`00:06:14 → 00:07:01`　11 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S06)
 
 小船落在刚才背鳍的位置，红日回应灯塔。留住纸的纤维和木刻刀痕，只做轻微着墨。
 
@@ -154,7 +154,7 @@ One wide 16:9 2048x1152 full-bleed macro art reproduction. Hand-printed woodcut 
 
 ### 07　松开船舷
 
-`00:07:01 → 00:07:14`　13 帧　·　Kling 4.5 Preview
+`00:07:01 → 00:07:14`　13 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S07)
 
 切入时手仍压着船舷，随后松开。取手离开画面之前的一段，让下一次撒网接住这股力。
 
@@ -175,7 +175,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 08　网坠打水
 
-`00:07:14 → 00:08:03`　13 帧　·　Kling 4.5 Preview
+`00:07:14 → 00:08:03`　13 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S08)
 
 看网坠落水处的白色细浪。选择网仍然通红、能辨认网眼的十几帧，避开后段浸透变暗。
 
@@ -196,7 +196,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 09　斗笠
 
-`00:08:03 → 00:08:16`　13 帧　·　静帧与灯光
+`00:08:03 → 00:08:16`　13 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S09)
 
 红网接到斗笠上放射状的竹篾。保留短暂停顿，让眼睛看清纹理。
 
@@ -215,7 +215,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 10　教堂的钟声
 
-`00:08:16 → 00:09:03`　11 帧　·　光学模拟
+`00:08:16 → 00:09:03`　11 帧　·　光学模拟　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S10)
 
 钟口的明暗交界接住帽檐。钟舌碰撞后荡开，钟的余音先带出下一镜。
 
@@ -248,7 +248,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 11　盛塘 · 蕉林外的天主堂
 
-`00:09:03 → 00:09:14`　11 帧　·　静帧与灯光
+`00:09:03 → 00:09:14`　11 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S11)
 
 火山石墙是中线，蕉林与教堂分别给后两镜埋下线索。光只从叶缝进入。
 
@@ -273,7 +273,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 12　蕉叶 · 露珠里倒悬的钟楼
 
-`00:09:14 → 00:10:02`　12 帧　·　光学模拟
+`00:09:14 → 00:10:02`　12 帧　·　光学模拟　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S12)
 
 折射取自上一镜钟楼，放大后才看得见倒立的屋顶与十字架。露珠沿弯曲叶缘滚动。
 
@@ -300,7 +300,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 13　早市的香蕉
 
-`00:10:02 → 00:10:14`　12 帧　·　静帧与灯光
+`00:10:02 → 00:10:14`　12 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S13)
 
 让叶上的水滴接到香蕉皮的小水珠，右边的拇指再接揭盖的手。放弃过于整齐的一排香蕉。
 
@@ -325,7 +325,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 14　揭笼
 
-`00:10:14 → 00:11:06`　16 帧　·　Kling 4.5 Preview
+`00:10:14 → 00:11:06`　16 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S14)
 
 取提环受力、盖子离开、热气冲出来的连续动作。盖沿暂时离开中线，下一道弧由蟹壳接住。
 
@@ -346,7 +346,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 15　蒸蟹 · 蟹壳上的蒸汽
 
-`00:11:06 → 00:12:00`　18 帧　·　视频蒸汽合成
+`00:11:06 → 00:12:00`　18 帧　·　视频蒸汽合成　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S15)
 
 前镜用到源帧 46，源帧 48 起的热气继续透过蟹壳近景。两镜共用一次生成。
 
@@ -367,7 +367,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 16　鳄鱼山 · 浪击火山崖
 
-`00:12:00 → 00:12:20`　20 帧　·　MiniMax H3
+`00:12:00 → 00:12:20`　20 帧　·　MiniMax H3　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S16)
 
 红蟹壳切到红色火山岩，从极近到极远。模型裁掉了原图四周，按石壁和栈道匹配回原图，留住很小的红衣人。
 
@@ -394,7 +394,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 17　滴水丹屏 · 火山岩层
 
-`00:12:20 → 00:13:05`　9 帧　·　静帧与灯光
+`00:12:20 → 00:13:05`　9 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S17)
 
 顺着岸边横向岩层切近。线索从地貌转到一层层堆积的时间。
 
@@ -413,7 +413,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 18　版画 · 地层剖面
 
-`00:13:05 → 00:13:11`　6 帧　·　程序绘制
+`00:13:05 → 00:13:11`　6 帧　·　程序绘制　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S18)
 
 六帧里把岩层翻成版画剖面，给下一镜留出足够的冷暖反差。纹理由程序绘制。
 
@@ -423,7 +423,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 19　火山弹
 
-`00:13:11 → 00:13:17`　6 帧　·　静帧与灯光
+`00:13:11 → 00:13:17`　6 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S19)
 
 切回一块黑色熔岩。保留高光中的凹凸面，提示它和开头的熔体是同一种物质。
 
@@ -442,7 +442,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 20　退潮 · 留在沙上的扇贝
 
-`00:13:17 → 00:14:15`　22 帧　·　Kling 4.5 Preview
+`00:13:17 → 00:14:15`　22 帧　·　Kling 4.5 Preview　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S20)
 
 文案第一次落在动作的结果上。水要退，扇贝要留，泡沫消失后仍有湿沙。
 
@@ -463,7 +463,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 21　扇贝的褶
 
-`00:14:15 → 00:14:23`　8 帧　·　静帧与灯光
+`00:14:15 → 00:14:23`　8 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S21)
 
 扇贝的边缘有几个峰。只让最中间的一瓣接到上一镜的壳顶，不把天然波纹压平。
 
@@ -482,7 +482,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 22　北海贝雕 · 风帆
 
-`00:14:23 → 00:15:12`　13 帧　·　静帧与灯光
+`00:14:23 → 00:15:12`　13 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S22)
 
 扇贝的色泽接入北海贝雕意象。微小的帆船对应前面的木刻船，下一剪回到真实尺度的海湾。
 
@@ -501,7 +501,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 23　南湾 · 远眺
 
-`00:15:12 → 00:16:01`　13 帧　·　静帧与灯光
+`00:15:12 → 00:16:01`　13 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S23)
 
 贝壳上的小船变成南湾里的渔船。由此进入最后一段加速。
 
@@ -520,7 +520,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 24　游鱼银鳞
 
-`00:16:01 → 00:16:14`　13 帧　·　静帧与灯光
+`00:16:01 → 00:16:14`　13 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S24)
 
 镜头回到近处的银鳞，以短暂扫光带出刺绣的丝线。
 
@@ -545,7 +545,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 25　绣出的海
 
-`00:16:14 → 00:17:04`　14 帧　·　静帧与灯光
+`00:16:14 → 00:17:04`　14 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S25)
 
 红色绣地和海水纹回到手作。留出静止一瞬，给下一镜的旋转做准备。
 
@@ -564,7 +564,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 26　铜制航海罗盘
 
-`00:17:04 → 00:17:18`　14 帧　·　三维
+`00:17:04 → 00:17:18`　14 帧　·　三维　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S26)
 
 独立建模的罗盘，指向北的字母和刻度同步转动。只使用实际渲染的 14 帧。
 
@@ -574,7 +574,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 27　三角梅
 
-`00:17:18 → 00:18:01`　7 帧　·　静帧与灯光
+`00:17:18 → 00:18:01`　7 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S27)
 
 三角梅的花脉替代刻线。玫红与天空让眼睛休息片刻。
 
@@ -593,7 +593,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 28　崖上的仙人掌
 
-`00:18:01 → 00:18:05`　4 帧　·　静帧与灯光
+`00:18:01 → 00:18:05`　4 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S28)
 
 仙人掌上的刺在四帧内扫过，给橙黄色浮球留出节拍位置。
 
@@ -618,7 +618,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 29　浮球与绳结
 
-`00:18:05 → 00:18:11`　6 帧　·　静帧与灯光
+`00:18:05 → 00:18:11`　6 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S29)
 
 绳结接住仙人掌边缘的小尖刺。终剪把这一刀往前移一帧，对齐拨弦。
 
@@ -637,7 +637,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 30　彩窗
 
-`00:18:11 → 00:18:15`　4 帧　·　静帧与灯光
+`00:18:11 → 00:18:15`　4 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S30)
 
 借彩窗的铅条把视线引向透镜，照应前面的教堂。这是艺术化细节。
 
@@ -656,7 +656,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 31　灯塔的透镜
 
-`00:18:15 → 00:18:21`　6 帧　·　静帧与灯光
+`00:18:15 → 00:18:21`　6 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S31)
 
 灯塔的层层透镜回应开场。控制反光强度，避免盖住字。
 
@@ -675,7 +675,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 32　落日
 
-`00:18:21 → 00:19:01`　4 帧　·　静帧与灯光
+`00:18:21 → 00:19:01`　4 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S32)
 
 太阳回到一开始的橙红色，这次只留四帧。
 
@@ -694,7 +694,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 33　鲸背 · 纸上回声
 
-`00:19:01 → 00:19:07`　6 帧　·　静帧与灯光
+`00:19:01 → 00:19:07`　6 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S33)
 
 鲸背从海面回到一张白纸上。让镰形背鳍再出现一次，明纸紧接深色的夜光浪。
 
@@ -713,7 +713,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 34　夜光海 · 浪花
 
-`00:19:07 → 00:19:12`　5 帧　·　静帧与灯光
+`00:19:07 → 00:19:12`　5 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S34)
 
 海里的冷光闪一下。近处一团浪花，下一剪是远处整座渔港。
 
@@ -732,7 +732,7 @@ Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 
 
 ### 35　渔港 · 南湾灯火
 
-`00:19:12 → 00:20:00`　12 帧　·　静帧与灯光
+`00:19:12 → 00:20:00`　12 帧　·　静帧与灯光　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S35)
 
 一线金色渔火围成湾，呼应火山熔体。多停几帧让尺度变大，随末次击鼓切走。
 
@@ -751,7 +751,7 @@ Create a single landscape photographic frame for a live-action art film about We
 
 ### 36　五彩滩 · 赶海人
 
-`00:20:00 → 00:24:00`　96 帧　·　MiniMax H3
+`00:20:00 → 00:24:00`　96 帧　·　MiniMax H3　·　[看这一镜](https://odinzx.github.io/weizhou-island/#S36)
 
 最后四秒只留小幅收镜和赶海人走路。看脚、提篮和倒影是否同向。片名留一笔中文题字，末尾听见海。
 

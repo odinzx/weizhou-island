@@ -32,6 +32,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_choices_have_cut_context(self):
         whale = project.get_shot(5, True)
+        self.assertEqual(whale["view_url"], "https://odinzx.github.io/weizhou-island/#S05")
         self.assertEqual(whale["camera"]["frames"], list(range(19, 70, 2)))
         self.assertEqual([x["code"] for x in whale["candidates"]], ["W05A", "W05B"])
         self.assertEqual(whale["candidates"][1]["used"], [])
@@ -57,6 +58,26 @@ class CatalogTests(unittest.TestCase):
         )
         self.assertEqual((ROOT / "docs/SHOTS.md").read_text(encoding="utf8"), shot_notes.render())
 
+    def test_no_account_pages_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "public site"
+            cmd = [sys.executable, str(ROOT / "tools/site.py"), str(out)]
+            subprocess.run(cmd, capture_output=True, check=True, timeout=40)
+            data = (out / "shots.js").read_text(encoding="utf8").strip()
+            self.assertTrue(data.startswith("window.filmData="))
+            book = json.loads(data.split("=", 1)[1].removesuffix(";"))
+            self.assertEqual([len(book["shots"]), len(book["takes"])], [36, 11])
+            self.assertFalse(book["master"])
+            self.assertNotIn("task_id", data)
+            self.assertNotIn("workspace/", data)
+            self.assertNotIn("project", book)
+            self.assertTrue((out / ".nojekyll").is_file())
+            self.assertEqual(
+                project.digest(out / "film.mp4"), project.digest(ROOT / "showcase/film.mp4")
+            )
+            self.assertFalse((out / "film-1080.mp4").exists())
+            self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
+
     def test_public_records_only(self):
         receipt_files = sorted((ROOT / "v2/source").glob("*.receipt.json"))
         self.assertEqual(len(receipt_files), 11)
@@ -77,6 +98,7 @@ class CatalogTests(unittest.TestCase):
                     ("film", "README.md"),
                     ("v2", "README.md"),
                     ("v2", "制作复盘.md"),
+                    ("site", "README.md"),
                     ("docs/boards", "README.md"),
                 ]
             ),
