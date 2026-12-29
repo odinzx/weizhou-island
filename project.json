@@ -14,6 +14,7 @@
   "timing": {"origin": 0, "timeline": "[start,end)", "selected_source_frames": "inclusive first and last, integer step"},
   "agents": "AGENTS.md",
   "web": "https://odinzx.github.io/weizhou-island/",
+  "share_poster": "showcase/share.jpg",
   "viewer": "index.html",
   "proxy": "showcase/film.mp4",
   "catalog": "v2/镜头档案.json",

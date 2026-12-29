@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <title>涠洲岛｜火山留下一湾海 · Karma AI Studio</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      :root {
+        --paper: #faf3e8;
+        --apricot: #ffac78;
+        --rule: #495150;
+      }
+      body {
+        width: 1080px;
+        height: 1440px;
+        background: #101717;
+        color: var(--paper);
+        font-family: 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+      }
+      header,
+      .brand,
+      .bottom,
+      .ribbon,
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      header {
+        height: 94px;
+        margin: 0 54px;
+        font-size: 26px;
+        letter-spacing: 5px;
+      }
+      .brand {
+        gap: 18px;
+        font:
+          bold 35px Georgia,
+          serif;
+        letter-spacing: 2px;
+      }
+      .brand img {
+        width: 62px;
+      }
+      .brand small {
+        font:
+          23px 'SFMono-Regular',
+          monospace;
+        color: #c5d2cb;
+        letter-spacing: 3px;
+      }
+      #hero {
+        display: block;
+        width: 1080px;
+        height: 608px;
+        object-fit: cover;
+      }
+      main {
+        padding: 0 54px;
+      }
+      .ribbon {
+        height: 66px;
+        font-size: 24px;
+        color: var(--apricot);
+        letter-spacing: 3px;
+      }
+      .mono,
+      .tiles span {
+        font-family: 'SFMono-Regular', Consolas, monospace;
+      }
+      .ribbon .mono {
+        color: #b5c2b9;
+        font-size: 21px;
+        letter-spacing: 2px;
+      }
+      .tiles {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+      }
+      .tiles div {
+        position: relative;
+        height: 133px;
+        background-image: url('../showcase/shots.jpg');
+        background-size: 604.16667% 607.40741%;
+      }
+      .tiles span {
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: white;
+        padding: 9px 30px 18px 10px;
+        font-size: 17px;
+        font-weight: 600;
+        background: linear-gradient(145deg, #071216ab, transparent 62%);
+        text-shadow: 0 1px 3px #171717;
+      }
+      .bottom {
+        margin-top: 19px;
+        align-items: center;
+      }
+      #qr {
+        width: 296px;
+        height: 296px;
+      }
+      h1 {
+        font:
+          700 69px/1.28 'Songti SC',
+          'Noto Serif CJK SC',
+          serif;
+        letter-spacing: 4px;
+        margin-bottom: 23px;
+      }
+      .copy p {
+        color: #d5ddd6;
+        font-size: 29px;
+        line-height: 1.55;
+        letter-spacing: 1px;
+      }
+      .copy .action {
+        color: var(--apricot);
+        font-weight: 500;
+        margin-top: 16px;
+        font-size: 29px;
+      }
+      footer {
+        border-top: 1px solid var(--rule);
+        margin-top: 20px;
+        padding-top: 13px;
+        font-size: 21px;
+        letter-spacing: 1px;
+        color: #afbeb4;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><img src="mark.svg" alt="" />KARMA <small>AI STUDIO</small></div>
+      <div>短片制作手记</div>
+    </header>
+    <img id="hero" src="../showcase/cover.jpg" alt="涠洲岛，赶海人踏过潮池" />
+    <main>
+      <div class="ribbon">
+        <span>24 秒　/　36 镜　/　一条弧线</span><span class="mono">WEIZHOU ISLAND</span>
+      </div>
+      <div class="tiles">
+        <div style="background-position: 0% 0%"><span>01</span></div>
+        <div style="background-position: 20% 0%"><span>02</span></div>
+        <div style="background-position: 80% 0%"><span>05</span></div>
+        <div style="background-position: 40% 20%"><span>09</span></div>
+        <div style="background-position: 100% 20%"><span>12</span></div>
+        <div style="background-position: 40% 40%"><span>15</span></div>
+        <div style="background-position: 20% 60%"><span>20</span></div>
+        <div style="background-position: 80% 100%"><span>35</span></div>
+      </div>
+      <div class="bottom">
+        <div class="copy">
+          <h1>火山留下一湾海</h1>
+          <p>逐镜提示词、剪辑代码和工作流已公开</p>
+          <p class="action">长按识别二维码，看正片、查分镜　↗</p>
+        </div>
+        <img id="qr" src="screening.svg" alt="在线放映页二维码" />
+      </div>
+      <footer>
+        <span class="mono">odinzx.github.io/weizhou-island/</span
+        ><span>AI 辅助创作　·　素材 CC BY-NC 4.0</span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -8,7 +8,7 @@ Follow the arc across the middle of the frame. Watch for the church tower reflec
 
 A 24-second concept film about Weizhou Island, Beihai, Guangxi, made by Karma AI Studio. Inspired by [zahT3 / China](https://github.com/zahT3/china). The images are artistic reconstructions made with AI, 3D and procedural compositing. We created separate music and sound design.
 
-Jump to [the whale](https://odinzx.github.io/weizhou-island/#S05), [the dewdrop](https://odinzx.github.io/weizhou-island/#S12) or [the final shot](https://odinzx.github.io/weizhou-island/#S36). Switch from 720p to 1080p in the player. [Viewer source](site/README.md).
+Jump to [the whale](https://odinzx.github.io/weizhou-island/#S05), [the dewdrop](https://odinzx.github.io/weizhou-island/#S12) or [the final shot](https://odinzx.github.io/weizhou-island/#S36). Switch from 720p to 1080p in the player. [Viewer source](site/README.md) · [Share poster with QR code](showcase/share.jpg).
 
 ## Pick the smallest download that fits
 

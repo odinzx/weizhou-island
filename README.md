@@ -22,7 +22,9 @@
 | 拆开整部片 | [完整工程包](https://github.com/odinzx/weizhou-island/releases/download/v1.0.0/weizhou-project.zip) · 约 0.5 GiB。含代码、两版成片、试镜、底图、声音、三维序列和多版本审片台 |
 | 用剪辑软件重剪 | [ProRes 剪辑包](https://github.com/odinzx/weizhou-island/releases/download/v1.0.0/weizhou-edit.zip) · 约 1.15 GiB。无字底片、透明字幕、三分轨、总混和 [FCPXML 生成方法](docs/EDIT.md) |
 
-**从视频号来的朋友**，想自己试一次，拿第三行的工作流包就够了。先看 `README.md`，再动手改四帧。以上下载都能离线使用。工具代码按 [MIT](LICENSE) 开源，本片自带的视听素材按 [CC BY-NC 4.0](MEDIA.md) 分享。
+**从视频号来的朋友**，想自己试一次，下载上面的工作流包就够了。先看 `README.md`，再动手改四帧。想分享给朋友，可以保存[带看片二维码的竖版海报](showcase/share.jpg)。
+
+以上下载都能离线使用。工具代码按 [MIT](LICENSE) 开源，本片自带的视听素材按 [CC BY-NC 4.0](MEDIA.md) 分享。
 
 ## 一刀为什么落在这里
 
