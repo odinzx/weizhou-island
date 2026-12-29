@@ -28,7 +28,8 @@ body {
   background: #efb78b;
   color: #112124;
 }
-[hidden] {
+[hidden],
+html:not(.interactive) :is(.tap, .controls, .introButtons, .board) {
   display: none !important;
 }
 .defs {
@@ -517,10 +518,13 @@ aside h2 {
   aspect-ratio: 16/9;
   position: relative;
   background-color: var(--surface);
-  background-image: url('shots.jpg');
+  background-image: url('thumbs.jpg');
   background-repeat: no-repeat;
   background-size: 604.16667% 607.40741%;
   min-height: 0;
+}
+dialog[open] #detailImage {
+  background-image: url('shots.jpg'), url('thumbs.jpg');
 }
 #shots button:focus-visible {
   outline-offset: 2px;
@@ -928,7 +932,8 @@ details pre {
     gap: 9px;
   }
   footer .links {
-    gap: 20px;
+    gap: 0 16px;
+    flex-wrap: wrap;
   }
   .dialogTop {
     padding: 10px 16px;
