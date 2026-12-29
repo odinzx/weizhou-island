@@ -1,0 +1,19 @@
+W14   /   揭笼  ·  V2
+
+取提环受力、盖子离开、热气冲出来的连续动作。盖沿暂时离开中线，下一道弧由蟹壳接住。
+
+S15   前镜用到源帧 46，源帧 48 起的热气继续透过蟹壳近景。两镜共用一次生成。
+
+W14A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 16–46，步长 2，入片 16 帧
+
+S15   源帧 48–65，步长 1，入片 18 帧
+
+动作提示词
+The fingers grip the loop and lift the entire woven lid vertically off the stationary bamboo steamer, releasing a thick sudden billow of backlit white steam. The cover rises out of frame. A glimpse of an orange cooked crab underneath the vapor. Locked tripod close-up, real time, silent.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single landscape photographic frame for a live-action art film about Weizhou, Beibu Gulf, Guangxi. Ultra wide horizontal 16:9, 2048 × 1152. An evocative documentary commercial close-up from a real southern Chinese fishing family kitchen. Side-on, compressed 85mm lens, looking across the just slightly domed woven lid of a worn cylindrical bamboo steamer. Extreme low camera, level with its rim. Its gently rounded top cuts the frame horizontally about halfway up. An old sunworn cook's hand coming down from upper right grasps a single tightly braided small dark loop handle at center, delicately pinching with thumb and forefinger. The edge of the thin lid and the separate rim of the steamer below meeting at a narrow dark seam just below mid-frame, blackened here and there. It is closed, and all the action is still to come. Sickles of steam backlit against the dark. Another wider band of stained bamboo below that. The container fills all the width and runs off both sides, foreground out of focus. The fingers, curled handle, and overlapping bands below it are in sharp focus. One long shaft of warm directional side light from a doorway catching curling steam and fingertips. A worn black unlit kitchen behind it, unfussy black shadows. Deep rich brown tones, honest tactile detail, gentle tonal rolloff, hand texture, steam. The hand occupies around a fifth of the entire frame. No additional objects, no visible food, no face, no metal. Single image. Full-bleed 16:9. Realistic, deep tactile detail, film negative with restrained halation and fine-grained blacks. No captions, no letters, no watermark or border. No collage or drawn graphics.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

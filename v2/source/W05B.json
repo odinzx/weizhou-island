@@ -1,0 +1,13 @@
+{
+  "model": "minimax-h3",
+  "params": {
+    "duration": 5,
+    "resolution": "2K",
+    "generate_audio": false,
+    "ratio": "16:9"
+  },
+  "images": [
+    "film/plates/05_surfacing.png"
+  ],
+  "prompt": "Fixed telephoto wildlife photography, a single unbroken view at water level. A Bryde's whale dives forward towards the LEFT. Its back rolls up out of the sea, water cascading down its flanks, its one small curved dorsal fin passes steadily LEFT through the CENTER of the frame and slips completely under water by the third second. Just a golden ripple and distant calm sea remain. Keep the camera stationary as the animal swims out of shot. The tail stays submerged. Lifesize and unhurried, actual speed. Preserve the peach light and scale. Silent."
+}

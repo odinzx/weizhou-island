@@ -1,0 +1,15 @@
+W08   /   网坠打水  ·  V2
+
+看网坠落水处的白色细浪。选择网仍然通红、能辨认网眼的十几帧，避开后段浸透变暗。
+
+W08A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 4–16，步长 1，入片 13 帧
+
+动作提示词
+Overhead locked shot, one cast net falls flat on the sea. Start on impact. The weighted yellow rim of the vermilion mesh strikes the dark teal water in a quick cascading slap from left to right, throwing a thin graceful curved crown of bright white spray into the air all along the edge. Individual droplets hang, glitter and fall back, tiny concentric ripples run out over the open water. The scarlet wet mesh darkens slightly and settles under the surface, still very visible. Gravity and water resistance. The broad curved outline remains in place, no change of scale. High speed film, single take, no cuts, tripod static, no new objects.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 2048 x 1152. A carefully art-directed frame for a poetic fine-art travel film about Weizhou, Guangxi, China. A straight down aerial photograph on an intense dark petrol sea. The thin golden-orange outer edge of an almost fully spread traditional circular cast fishing net on the water. Cropped very tight so only the top segment of the circle appears, in the lower half of frame, like a huge broad low arc, highest at image center exactly halfway up the image and extending well beyond both sides. The thin orange weighted edge is knotted at regular intervals, with a detailed radiant gauzy mesh in warm vermilion spreading downwards, highly visible against the blue green sea with small bright glints and tiny bubbles where the rope meets the water. Clean, dark, nearly featureless water above. Abstract aerial of a real fishing operation in the Beibu Gulf. No boat, horizon, sun, person, basket, text, fish or land. Strong simple image, very real fiber texture. Photographic, shot on a real lens, artful composition, a tangible sense of scale. Rich elemental colors, controlled highlights, subtle 35mm color-negative texture, lively shadows. No typography or text of any kind, no logos, no borders, no watermark, no letterboxing, no collage, no artificially drawn arcs.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

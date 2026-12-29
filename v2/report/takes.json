@@ -1,0 +1,277 @@
+[
+  {
+    "code": "W01A",
+    "src": "media/W01A/W01A.mp4",
+    "sha256": "ca6d0a1d24649671ef8385d8ad40a12d22347ce631d64c87b688ac7b302b8fb1",
+    "model": "minimax-h3",
+    "points": 144,
+    "fps": 24.0,
+    "frames": 124,
+    "width": 2560,
+    "height": 1440,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 0.7081,
+    "phase4": [
+      0.718,
+      1.4991,
+      0.662,
+      0.636
+    ],
+    "flag": true
+  },
+  {
+    "code": "W02A",
+    "src": "media/W02A/W02A.mp4",
+    "sha256": "20354a57712a28bc8cb2249d92f30a6afbe46fe208297ef412e9c7d29ab7197d",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 3.6507,
+    "phase4": [
+      0.9478,
+      1.3362,
+      0.9496,
+      0.8595
+    ],
+    "flag": false
+  },
+  {
+    "code": "W03A",
+    "src": "media/W03A/W03A.mp4",
+    "sha256": "1cd5e9e6e4d7f2b2d0ec8c4a304b5137819ff93d8799d43af2a4408570326a10",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 2.565,
+    "phase4": [
+      0.9966,
+      0.9873,
+      1.0622,
+      0.9343
+    ],
+    "flag": false
+  },
+  {
+    "code": "W05A",
+    "src": "media/W05A/W05A.mp4",
+    "sha256": "4eda1e1810a27d1bb4c165c582fedd9f2eb245f4be8940ab4d48257b74ec0f9c",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 2.6313,
+    "phase4": [
+      0.8525,
+      1.6699,
+      0.7527,
+      0.7838
+    ],
+    "flag": true
+  },
+  {
+    "code": "W05B",
+    "src": "media/W05B/W05B.mp4",
+    "sha256": "865d56392a5acef4f6946b6952b050cfe088d0cb9bbb52152c28e669c4b54cac",
+    "model": "minimax-h3",
+    "points": 144,
+    "fps": 24.0,
+    "frames": 124,
+    "width": 2560,
+    "height": 1440,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 1.2037,
+    "phase4": [
+      0.9634,
+      1.0087,
+      0.9652,
+      0.9521
+    ],
+    "flag": false
+  },
+  {
+    "code": "W07A",
+    "src": "media/W07A/W07A.mp4",
+    "sha256": "1249edead98bb529309afe6603fc61595a5c8848b003c2f30fe97157d3088807",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 2.3272,
+    "phase4": [
+      0.9161,
+      1.0706,
+      1.0024,
+      0.9752
+    ],
+    "flag": false
+  },
+  {
+    "code": "W08A",
+    "src": "media/W08A/W08A.mp4",
+    "sha256": "aff02ec70b71e164cd0bbaa1c6b536e25569ca2d4520cbd3495422fcd74fc18a",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 1.212,
+    "phase4": [
+      1.0538,
+      1.0023,
+      0.9894,
+      0.9253
+    ],
+    "flag": false
+  },
+  {
+    "code": "W14A",
+    "src": "media/W14A/W14A.mp4",
+    "sha256": "73963047d73f3f109e7b3c2e8c8ed0ffa69908a741aa8e2b05a595c01147e3b7",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 9.6037,
+    "phase4": [
+      1.0222,
+      1.016,
+      0.9708,
+      0.9769
+    ],
+    "flag": false
+  },
+  {
+    "code": "W16A",
+    "src": "media/W16A/W16A.mp4",
+    "sha256": "3fe8cc765db1c86ea4970be2e02f694c1dc146684de872ae2b5334ac80447528",
+    "model": "minimax-h3",
+    "points": 144,
+    "fps": 24.0,
+    "frames": 124,
+    "width": 2560,
+    "height": 1440,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 0.8699,
+    "phase4": [
+      0.9838,
+      1.0019,
+      1.0105,
+      0.991
+    ],
+    "flag": false
+  },
+  {
+    "code": "W20A",
+    "src": "media/W20A/W20A.mp4",
+    "sha256": "220c5ad29ece2fa28d3274d85d834741b5871a8ab513c43b11e212e3722a0cb3",
+    "model": "kling-v4.5-preview",
+    "points": 136,
+    "fps": 24.0,
+    "frames": 73,
+    "width": 1916,
+    "height": 1080,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 1.3845,
+    "phase4": [
+      0.9933,
+      0.9874,
+      1.0191,
+      1.0391
+    ],
+    "flag": false
+  },
+  {
+    "code": "W36A",
+    "src": "media/W36A/W36A.mp4",
+    "sha256": "980dff65ec82acd61465efa7301d977da517c4453aae6f7e01eecc2524eebe09",
+    "model": "minimax-h3",
+    "points": 144,
+    "fps": 24.0,
+    "frames": 124,
+    "width": 2560,
+    "height": 1440,
+    "quality": {
+      "max_cfr_error_frames": 0.0,
+      "nonincreasing_time": [],
+      "same_picture_steps": [],
+      "almost_black_or_white": []
+    },
+    "motion": 0.1167,
+    "phase4": [
+      0.9589,
+      1.3177,
+      0.8645,
+      0.8063
+    ],
+    "flag": false
+  }
+]

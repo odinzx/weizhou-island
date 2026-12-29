@@ -1,0 +1,15 @@
+W16   /   鳄鱼山 · 浪击火山崖  ·  V2
+
+红蟹壳切到红色火山岩，从极近到极远。模型裁掉了原图四周，按石壁和栈道匹配回原图，留住很小的红衣人。
+
+W16A   入选   /   MiniMax H3   /   5 秒   2K   144 积分
+2560 × 1440   124 帧   24 fps
+源帧 13–51，步长 2，入片 20 帧
+
+动作提示词
+Long lens coastal wildlife cinematography. Perfectly stationary, unchanging framing with the exact same headland and sky. The wave at bottom RIGHT crests then slams forcefully against the far right foot of the black volcanic cliff and erupts vertically in a glorious plume of foamy white surf. Wind whips the fine spray back out to sea. A patch of sunlight slides across the copper strata as fast shadows of clouds move across the dark rocks. The one very tiny walker wearing red at bottom LEFT continues walking carefully on the walkway. The trees up on the ridge moving gently in the wind. Real ocean physics. No camera movement, no push or reframing. Only one wave. Continuous shot, no cuts. No new elements in the sky or water. No text.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single landscape photographic frame for a live-action art film about Weizhou, Beibu Gulf, Guangxi. Ultra wide horizontal 16:9, 2048 × 1152. Please recompose this exact remarkable shot slightly wider and with MUCH MORE SKY above the headland, still horizontal, full frame. Landscape needs to sit lower in the picture so its scale is grander. Make a generous, empty luminous sky occupy 52 percent of the image. The highest point of the thin soft curving dark-green line of trees MUST BE CENTERED AT OR BELOW THE HORIZONTAL CENTER LINE of the picture. Similar softly domed volcanic outcrop, on the left and right the trees slope down towards both edges. Make that foliage a very natural, relatively smooth and CONTINUOUS RIDGE, without the tufts of trees sticking up in this picture. Beautiful clean contour. The cliff face beneath it should fill just over one third of the picture, with breathtaking warm light falling on every band of rust and charcoal rock. Keep the unique narrow boardwalk down by the shore, one solitary extremely tiny individual in bright vermilion coat on the walkway left, distinctly separate from the dark basalt behind them. Keep the crest of the white wave against the rock on the right underneath. Keep the moody storm light. Same realistic art direction, photographic scale, detail, textures, cave, colors. Do NOT add more foreground water or any new elements. The key difference is more top space above the ridge and fewer tree tufts. No titles or borders. Full-bleed 16:9. Realistic, deep tactile detail, film negative with restrained halation and fine-grained blacks. No captions, no letters, no watermark or border. No collage or drawn graphics.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

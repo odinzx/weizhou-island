@@ -1,0 +1,9 @@
+{
+  "take": "W05B",
+  "model_id": "minimax-h3",
+  "status": "succeeded",
+  "usage": {
+    "points_consumed": 144
+  },
+  "sha256": "865d56392a5acef4f6946b6952b050cfe088d0cb9bbb52152c28e669c4b54cac"
+}

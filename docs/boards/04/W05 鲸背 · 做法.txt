@@ -1,0 +1,22 @@
+W05   /   鲸背 · 换气  ·  V2
+
+同图对拍。A 的鳍向左移，水膜顺着背部走，出画前仍有一道完整的背。B 下潜更彻底，后段弧顶和鳍分得太远。选 A，留 B 供需要完整下潜的片子使用。
+
+W05A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 19–69，步长 2，入片 26 帧
+
+动作提示词
+Locked 300mm waterline close-up. The whale glides left, arching its massive back through the surface, shedding a glistening sheet of water in fine rivulets. Its single dorsal fin follows the curve down into a low amber wake. One continuous shot, natural speed, silent.
+
+W05B   备选   /   MiniMax H3   /   5 秒   2K   144 积分
+2560 × 1440   124 帧   24 fps
+备选 · 未采用
+
+动作提示词
+Fixed telephoto wildlife photography, a single unbroken view at water level. A Bryde's whale dives forward towards the LEFT. Its back rolls up out of the sea, water cascading down its flanks, its one small curved dorsal fin passes steadily LEFT through the CENTER of the frame and slips completely under water by the third second. Just a golden ripple and distant calm sea remain. Keep the camera stationary as the animal swims out of shot. The tail stays submerged. Lifesize and unhurried, actual speed. Preserve the peach light and scale. Silent.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a variation on this single 16:9 wildlife movie frame for a portrait of the Beibu Gulf. Reframe slightly wider on the right of this sea-level photograph of a Bryde's whale surfacing. Keep the arched silhouette of the wet back occupying the entire lower half edge to edge with a very low long rolling hump whose highest point is the exact center of the picture; but move the characteristic single small, slender, sharply curved dorsal fin INWARD towards the center so its tip lines up at about 77% of frame width from the left, with ample room to spare on the right for a moving camera. Keep the dorsal fin gracefully pointed toward the right as in this photo. Soft blush sky with no horizon. Show a few beautiful streams of water still running over the whale's dark gleaming wet back. Glints of liquid gold on the open sea in the bottom fifth of the shot. A world class intimate natural history photograph, controlled highlights, dark slate texture. Accurate Balaenoptera anatomy. Do not show head, tail, fins other than the single dorsal fin or any other animal. A single whale swimming. Keep the horizon invisible. No distractions, words, or letterboxing.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "film/plates/03_basalt.png"
+  ],
+  "prompt": "Locked 100mm macro in real time. A single breaking wave slaps against the BACK of this stone, flinging a short fan of bright white spray above the ridge. Clear water streams straight down over its pores, revealing the dark rock again. Sunlit, silent."
+}

@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "film/plates/02_lava.png"
+  ],
+  "prompt": "Locked-off 100mm macro. Pressurized molten lava slowly swells, splits the brittle black crust apart along one central vein and wells up bright orange, flowing heavily toward camera in folds, ending with glowing edges on the cracked crust. Preserve the skyline. Silent."
+}

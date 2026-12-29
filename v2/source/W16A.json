@@ -1,0 +1,13 @@
+{
+  "model": "minimax-h3",
+  "params": {
+    "duration": 5,
+    "resolution": "2K",
+    "generate_audio": false,
+    "ratio": "16:9"
+  },
+  "images": [
+    "v2/stills/16_headland.png"
+  ],
+  "prompt": "Long lens coastal wildlife cinematography. Perfectly stationary, unchanging framing with the exact same headland and sky. The wave at bottom RIGHT crests then slams forcefully against the far right foot of the black volcanic cliff and erupts vertically in a glorious plume of foamy white surf. Wind whips the fine spray back out to sea. A patch of sunlight slides across the copper strata as fast shadows of clouds move across the dark rocks. The one very tiny walker wearing red at bottom LEFT continues walking carefully on the walkway. The trees up on the ridge moving gently in the wind. Real ocean physics. No camera movement, no push or reframing. Only one wave. Continuous shot, no cuts. No new elements in the sky or water. No text."
+}

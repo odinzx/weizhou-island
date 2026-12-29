@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "v2/stills/14_steam.png"
+  ],
+  "prompt": "The fingers grip the loop and lift the entire woven lid vertically off the stationary bamboo steamer, releasing a thick sudden billow of backlit white steam. The cover rises out of frame. A glimpse of an orange cooked crab underneath the vapor. Locked tripod close-up, real time, silent."
+}

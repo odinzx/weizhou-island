@@ -1,0 +1,239 @@
+[
+  {
+    "name": "01 · V1 成片与分镜",
+    "items": [
+      {
+        "name": "01 涠洲岛.mp4",
+        "file": "交付/涠洲岛.mp4"
+      },
+      {
+        "name": "02 涠洲岛-无字版.mp4",
+        "file": "交付/涠洲岛-无字版.mp4"
+      },
+      {
+        "name": "03 涠洲岛-36镜.jpg",
+        "file": "交付/涠洲岛-36镜.jpg"
+      },
+      {
+        "name": "04 涠洲岛-封面.jpg",
+        "file": "交付/涠洲岛-封面.jpg"
+      },
+      {
+        "name": "05 导演手记.txt",
+        "file": "docs/boards/01/05 导演手记.txt"
+      },
+      {
+        "name": "06 逐镜剪辑表.txt",
+        "file": "docs/boards/01/06 逐镜剪辑表.txt"
+      }
+    ]
+  },
+  {
+    "name": "02 · V2 动作试镜",
+    "items": [
+      {
+        "name": "S02 熔岩 · V1.png",
+        "file": "film/plates/02_lava.png"
+      },
+      {
+        "name": "S02 熔岩 · V2.txt",
+        "file": "docs/boards/02/S02 熔岩 · V2.txt"
+      },
+      {
+        "name": "S05 鲸背 · V1.png",
+        "file": "film/plates/05_surfacing.png"
+      },
+      {
+        "name": "S05 鲸背 · V2.txt",
+        "file": "docs/boards/02/S05 鲸背 · V2.txt"
+      },
+      {
+        "name": "S08 撒网 · V1.png",
+        "file": "film/plates/08_net.png"
+      },
+      {
+        "name": "S08 撒网 · V2.txt",
+        "file": "docs/boards/02/S08 撒网 · V2.txt"
+      },
+      {
+        "name": "S14 揭笼 · V1.png",
+        "file": "film/plates/14_steamer.png"
+      },
+      {
+        "name": "S14 揭笼 · V2.txt",
+        "file": "docs/boards/02/S14 揭笼 · V2.txt"
+      },
+      {
+        "name": "S20 退潮 · V1.png",
+        "file": "film/plates/20_tide.png"
+      },
+      {
+        "name": "S20 退潮 · V2.txt",
+        "file": "docs/boards/02/S20 退潮 · V2.txt"
+      }
+    ]
+  },
+  {
+    "name": "03 · V2 正片与剪辑单",
+    "items": [
+      {
+        "name": "01 涠洲岛 V2 正片.mp4",
+        "file": "交付/V2/涠洲岛.mp4"
+      },
+      {
+        "name": "02 涠洲岛 V2 无字版.mp4",
+        "file": "交付/V2/涠洲岛-无字版.mp4"
+      },
+      {
+        "name": "03 涠洲岛 V2 分镜.jpg",
+        "file": "交付/V2/涠洲岛-36镜.jpg"
+      },
+      {
+        "name": "04 涠洲岛 V2 封面.jpg",
+        "file": "交付/V2/涠洲岛-封面.jpg"
+      },
+      {
+        "name": "05 导演手记与复用.txt",
+        "file": "docs/boards/03/05 导演手记与复用.txt"
+      },
+      {
+        "name": "06 终剪逐镜剪辑单.txt",
+        "file": "docs/boards/03/06 终剪逐镜剪辑单.txt"
+      }
+    ]
+  },
+  {
+    "name": "04 · 首帧与试镜｜灯塔到撒网",
+    "items": [
+      {
+        "name": "W01 灯塔 · 做法.txt",
+        "file": "docs/boards/04/W01 灯塔 · 做法.txt"
+      },
+      {
+        "name": "W01 灯塔 · 首帧.png",
+        "file": "v2/stills/01_lotus.png"
+      },
+      {
+        "name": "W01A 灯塔 · 入选.mp4",
+        "file": "v2/media/W01A/W01A.mp4"
+      },
+      {
+        "name": "W02 地火 · 做法.txt",
+        "file": "docs/boards/04/W02 地火 · 做法.txt"
+      },
+      {
+        "name": "W02 地火 · 首帧.png",
+        "file": "film/plates/02_lava.png"
+      },
+      {
+        "name": "W02A 地火 · 入选.mp4",
+        "file": "v2/media/W02A/W02A.mp4"
+      },
+      {
+        "name": "W03 击浪 · 做法.txt",
+        "file": "docs/boards/04/W03 击浪 · 做法.txt"
+      },
+      {
+        "name": "W03 击浪 · 首帧.png",
+        "file": "film/plates/03_basalt.png"
+      },
+      {
+        "name": "W03A 击浪 · 入选.mp4",
+        "file": "v2/media/W03A/W03A.mp4"
+      },
+      {
+        "name": "W05 鲸背 · 做法.txt",
+        "file": "docs/boards/04/W05 鲸背 · 做法.txt"
+      },
+      {
+        "name": "W05 鲸背 · 首帧.png",
+        "file": "film/plates/05_surfacing.png"
+      },
+      {
+        "name": "W05A 鲸背 · 入选.mp4",
+        "file": "v2/media/W05A/W05A.mp4"
+      },
+      {
+        "name": "W05B 鲸背 · 备选.mp4",
+        "file": "v2/media/W05B/W05B.mp4"
+      },
+      {
+        "name": "W07 船舷 · 做法.txt",
+        "file": "docs/boards/04/W07 船舷 · 做法.txt"
+      },
+      {
+        "name": "W07 船舷 · 首帧.png",
+        "file": "film/plates/07_prow.png"
+      },
+      {
+        "name": "W07A 船舷 · 入选.mp4",
+        "file": "v2/media/W07A/W07A.mp4"
+      },
+      {
+        "name": "W08 撒网 · 做法.txt",
+        "file": "docs/boards/04/W08 撒网 · 做法.txt"
+      },
+      {
+        "name": "W08 撒网 · 首帧.png",
+        "file": "film/plates/08_net.png"
+      },
+      {
+        "name": "W08A 撒网 · 入选.mp4",
+        "file": "v2/media/W08A/W08A.mp4"
+      }
+    ]
+  },
+  {
+    "name": "05 · 首帧与试镜｜揭笼到赶海",
+    "items": [
+      {
+        "name": "W14 揭笼 · 做法.txt",
+        "file": "docs/boards/05/W14 揭笼 · 做法.txt"
+      },
+      {
+        "name": "W14 揭笼 · 首帧.png",
+        "file": "v2/stills/14_steam.png"
+      },
+      {
+        "name": "W14A 揭笼 · 入选.mp4",
+        "file": "v2/media/W14A/W14A.mp4"
+      },
+      {
+        "name": "W16 火山崖 · 做法.txt",
+        "file": "docs/boards/05/W16 火山崖 · 做法.txt"
+      },
+      {
+        "name": "W16 火山崖 · 首帧.png",
+        "file": "v2/stills/16_headland.png"
+      },
+      {
+        "name": "W16A 火山崖 · 入选.mp4",
+        "file": "v2/media/W16A/W16A.mp4"
+      },
+      {
+        "name": "W20 退潮 · 做法.txt",
+        "file": "docs/boards/05/W20 退潮 · 做法.txt"
+      },
+      {
+        "name": "W20 退潮 · 首帧.png",
+        "file": "v2/stills/20_shell.png"
+      },
+      {
+        "name": "W20A 退潮 · 入选.mp4",
+        "file": "v2/media/W20A/W20A.mp4"
+      },
+      {
+        "name": "W36 赶海人 · 做法.txt",
+        "file": "docs/boards/05/W36 赶海人 · 做法.txt"
+      },
+      {
+        "name": "W36 赶海人 · 首帧.png",
+        "file": "film/alternates/36_mirror.png"
+      },
+      {
+        "name": "W36A 赶海人 · 入选.mp4",
+        "file": "v2/media/W36A/W36A.mp4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the project and follow MEDIA.md when reusing audiovisual material."
+title: "Weizhou Island · A Bay Left by Fire"
+type: software
+authors:
+  - name: "Karma AI Studio"
+version: "1.0.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/odinzx/weizhou-island"
+url: "https://github.com/odinzx/weizhou-island/releases/tag/v1.0.0"
+license: MIT
+keywords:
+  - filmmaking
+  - match cut
+  - shot list
+  - video editing
+  - Weizhou Island

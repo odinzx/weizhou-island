@@ -1,0 +1,15 @@
+W03   /   浪击玄武岩  ·  V2
+
+把浪的起点放在切入几帧之后。石头稳住，白沫从背后翻过来，下一镜才像沉入水下。
+
+W03A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 15–40，步长 1，入片 26 帧
+
+动作提示词
+Locked 100mm macro in real time. A single breaking wave slaps against the BACK of this stone, flinging a short fan of bright white spray above the ridge. Clear water streams straight down over its pores, revealing the dark rock again. Sunlit, silent.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 2048 x 1152. A carefully art-directed frame for a poetic fine-art travel film about Weizhou, Guangxi, China. Extreme close-up at the waterline on a tropical volcanic shore. One single enormous weather-rounded charcoal-black volcanic basalt boulder fills the entire bottom half of the frame edge to edge, crop into just the top of the rock. Its wide gently convex upper rim arcs from the lower left through exact image center level and down to the lower right. Rich surface of varied tiny mineral vesicles, damp, glistening graphite like obsidian, water running inside little pits, a few tiny ivory barnacles in one little cluster at lower right. A brutally simple background, brilliant glowing pale seafoam-turquoise ocean entirely out of focus, no horizon, one ethereal wash of tropical color. Hard low morning sunlight glances across the ridge from the left with bright prismatic highlights. Keep the air above completely clear, a moment before a wave hits, no spray, no foam or other rocks, no vegetation. Exquisite crisp macro photograph, 100mm, lateral grazing perspective. Photographic, shot on a real lens, artful composition, a tangible sense of scale. Rich elemental colors, controlled highlights, subtle 35mm color-negative texture, lively shadows. No typography or text of any kind, no logos, no borders, no watermark, no letterboxing, no collage, no artificially drawn arcs.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

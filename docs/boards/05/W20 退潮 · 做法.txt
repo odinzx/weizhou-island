@@ -1,0 +1,15 @@
+W20   /   退潮 · 留在沙上的扇贝  ·  V2
+
+文案第一次落在动作的结果上。水要退，扇贝要留，泡沫消失后仍有湿沙。
+
+W20A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 0–42，步长 2，入片 22 帧
+
+动作提示词
+An outgoing wave reveals a single peach fan shell resting in the sand. Locked macro camera, overhead. FROM THE FIRST FRAME the swash drains rapidly back down toward the bottom edge of frame, leaving the shell behind. The foamy leading edge breaks into lace and slides down over the ridges of the motionless shell, then off the bottom of the frame. Tiny rivulets stream down the glossy ridges, bubbles pop one by one and water soaks into the darkening sand. Hard warm grazing sunlight dances through the receding water. The shell is deeply embedded in the wet sand, stays absolutely stationary and keeps its shape. Camera is rock steady. One take, no zoom.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single landscape photographic frame for a live-action art film about Weizhou, Beibu Gulf, Guangxi. Ultra wide horizontal 16:9, 2048 × 1152. High-end natural history macro photography looking straight down on the swash line of a quiet shell beach at first light. Near the center just slightly to the right, under a skin of transparent water lies ONE small exquisite copper-peach fan-shaped natural scallop shell with visible striations and a pale scalloped outer edge, convex side up. It is about a sixth of the frame width. The straight hinge of the shell is on the bottom, its fan fans out to the top. At this instant the shell is still partly hidden under very shallow transparent salt water just before the waves pull back. The upper half is unmarked, dark warm silver beige wet sand and millions of fine shell grains. The lower half is a thin glassy translucent sea-green wash of water and fine filigree white foam that surges upward in a broad gently bowed lobe, kissing the top of the shell. A little morning sun reflects off the film of water, very low raking morning light from the left. Muted, intimate, misty, soft contrast. A single simple seashell is the focal point, no pebbles, no multiple shells, no starfish, no writing or figures, no land horizon. Full-bleed 16:9. Realistic, deep tactile detail, film negative with restrained halation and fine-grained blacks. No captions, no letters, no watermark or border. No collage or drawn graphics.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

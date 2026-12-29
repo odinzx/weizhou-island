@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "film/plates/05_surfacing.png"
+  ],
+  "prompt": "Locked 300mm waterline close-up. The whale glides left, arching its massive back through the surface, shedding a glistening sheet of water in fine rivulets. Its single dorsal fin follows the curve down into a low amber wake. One continuous shot, natural speed, silent."
+}

@@ -1,0 +1,13 @@
+{
+  "model": "minimax-h3",
+  "params": {
+    "duration": 5,
+    "resolution": "2K",
+    "generate_audio": false,
+    "ratio": "16:9"
+  },
+  "images": [
+    "film/alternates/36_mirror.png"
+  ],
+  "prompt": "Locked-off long lens, a silent dawn on the tidal reef. The distant solitary shellfish gatherer in the conical straw hat at screen right walks slowly and steadily to the LEFT along the thin ridge, staying small and in side profile against the sky. Three careful steps in real time, skirt flutters in the breeze, the wicker basket in the lowered hand swings slightly with each step. The clear inverted reflection moves identically in the mirror pool below her feet. The calm glassy water is almost perfectly still. A very thin wash of mist drifts out from beneath the headland on the far left. Static composition, long take, camera never moves. Only one person. No cuts, no letters."
+}

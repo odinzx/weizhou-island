@@ -1,0 +1,9 @@
+{
+  "take": "W03A",
+  "model_id": "kling-v4.5-preview",
+  "status": "succeeded",
+  "usage": {
+    "points_consumed": 136
+  },
+  "sha256": "1cd5e9e6e4d7f2b2d0ec8c4a304b5137819ff93d8799d43af2a4408570326a10"
+}

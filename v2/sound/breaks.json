@@ -1,0 +1,38 @@
+{
+  "seconds": 18,
+  "caption": {
+    "description": "A short HD stereo sound effects reel of six loud and distinct Foley and natural history effects, front and center, rich and present, crisp transients, very little background, captured close up by an expert field recordist. Hard cut with brief silence between different sounds. Effects only, no music, no speech or vocalization."
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 2.6,
+      "description": "A visceral flow of bubbling basalt lava in close-up. Thick pressure forcing molten rock up into the air, many small sharp cracks and one big bassy snap, spitting and sizzling."
+    },
+    {
+      "start": 2.6,
+      "end": 5.6,
+      "description": "One fin whale at the surface of the sea. A sudden massive wet jet of air comes out of its blowhole followed by a long soft spill of sea spray, then a liquid suction sound as its back submerges."
+    },
+    {
+      "start": 5.6,
+      "end": 8.4,
+      "description": "The sudden triple impact of a fishing net hitting the sea one weight at a time in quick succession, left-right-left, dozens of small individual droplets and wet sloshing."
+    },
+    {
+      "start": 8.4,
+      "end": 11,
+      "description": "Woody clack, sudden loud hiss of escaping steam, a bamboo lid lifted off a large steamer with boiling water, then stop."
+    },
+    {
+      "start": 11,
+      "end": 14.5,
+      "description": "Two deep resonant tolls on the same old bronze church bell. One struck note, a gap, then a second strike ringing out into the distance."
+    },
+    {
+      "start": 14.5,
+      "end": 18,
+      "description": "Gentle close swishing of three feet shuffling in a very shallow tide pool in the silence. Distinct wet splashing footsteps."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+W36   /   五彩滩 · 赶海人  ·  V2
+
+最后四秒只留小幅收镜和赶海人走路。看脚、提篮和倒影是否同向。片名留一笔中文题字，末尾听见海。
+
+W36A   入选   /   MiniMax H3   /   5 秒   2K   144 积分
+2560 × 1440   124 帧   24 fps
+源帧 14–109，步长 1，入片 96 帧
+
+动作提示词
+Locked-off long lens, a silent dawn on the tidal reef. The distant solitary shellfish gatherer in the conical straw hat at screen right walks slowly and steadily to the LEFT along the thin ridge, staying small and in side profile against the sky. Three careful steps in real time, skirt flutters in the breeze, the wicker basket in the lowered hand swings slightly with each step. The clear inverted reflection moves identically in the mirror pool below her feet. The calm glassy water is almost perfectly still. A very thin wash of mist drifts out from beneath the headland on the far left. Static composition, long take, camera never moves. Only one person. No cuts, no letters.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 2048 x 1152. A carefully art-directed frame for a poetic fine-art travel film about Weizhou, Guangxi, China. This is the final iconic image of a film about Weizhou: Wucai Tan at dawn in Guangxi as seen from the edge of the mirror-flat tide pool. Bold negative space, beautiful scale. A single thin DARK low strip of water-worn, rusty black lava rock, the far curved rim of a broad tidal pool, runs from left frame edge (at 72% of image height) up through the exact center of the photo (50% of height) and down to meet the right frame edge (72% of height). It forms a very clear gently curved natural arc, absolutely not built or a bridge. The lower half enclosed by that rim is pure sky reflected in a giant, still, mirror-like rock pool, the color of rose water and cool lavender-blue, with a few dark foreground rocks at the very bottom corners. Standing on the rim at the RIGHT fifth of the image is one tiny silhouette of a local islander in a deep red shirt and traditional straw hat holding a small rattan bucket next to him, still, gazing out at the sunrise, and his full dark reflection in the pool directly below him. He is 10% of the image height. At far left a distinct but distant warm apricot orange sun and reflection, flanked by receding, sea-eroded, layered reddish cliffs on the extreme left, a gentle pale mist evoking immense space. Upper half wide, utterly simple unbroken luminous sky, soft coral to lavender with the lightest of wispy clouds, cleanest at center. No sand, no structures. Delicate ethereal long telephoto photograph. A timeless quiet, exquisite and simple. Photographic, shot on a real lens, artful composition, a tangible sense of scale. Rich elemental colors, controlled highlights, subtle 35mm color-negative texture, lively shadows. No typography or text of any kind, no logos, no borders, no watermark, no letterboxing, no collage, no artificially drawn arcs.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

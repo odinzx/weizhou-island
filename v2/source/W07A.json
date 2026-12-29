@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "film/plates/07_prow.png"
+  ],
+  "prompt": "Inside a small moving fishing boat. Locked camera rigidly attached to the bow. A chop hits the bow, which stays fixed in frame as the dark choppy sea rushes past and sparkles with sunlight. The old fisherman's hand tightens once on the chipped red painted gunwale, then decisively LETS GO: fingers uncurl and the entire hand withdraws up and out of frame to the RIGHT. A fine splash of salt spray flies in from the left. Honest documentary realism, shallow depth of field on the textured weathered skin and wood. Single real-time gesture. No camera movement, no zoom, no cut, no additional hands."
+}

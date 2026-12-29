@@ -1,0 +1,134 @@
+{
+  "plate": "16_headland.png",
+  "movie": "W16A.mp4",
+  "plate_size": [
+    1672,
+    941
+  ],
+  "video_size": [
+    2560,
+    1440
+  ],
+  "maps": "normalized video (u,v,1) to normalized input still (x,y)",
+  "samples": [
+    {
+      "frame": 0,
+      "matches": 324,
+      "reliable": true,
+      "inliers": 253,
+      "inlier_fraction": 0.7809,
+      "hull_area_fraction": 0.4603,
+      "median_err_in_still_px": 0.973,
+      "matrix": [
+        [
+          0.6344786,
+          0.0005621,
+          0.1622849
+        ],
+        [
+          0.000472,
+          0.6224638,
+          0.3847945
+        ]
+      ]
+    },
+    {
+      "frame": 13,
+      "matches": 293,
+      "reliable": true,
+      "inliers": 222,
+      "inlier_fraction": 0.7577,
+      "hull_area_fraction": 0.4005,
+      "median_err_in_still_px": 0.892,
+      "matrix": [
+        [
+          0.6337916,
+          -0.0007464,
+          0.1633112
+        ],
+        [
+          0.0007154,
+          0.6223674,
+          0.3847672
+        ]
+      ]
+    },
+    {
+      "frame": 28,
+      "matches": 309,
+      "reliable": true,
+      "inliers": 227,
+      "inlier_fraction": 0.7346,
+      "hull_area_fraction": 0.3788,
+      "median_err_in_still_px": 0.91,
+      "matrix": [
+        [
+          0.6335823,
+          -0.0012492,
+          0.1637076
+        ],
+        [
+          0.0006651,
+          0.6222414,
+          0.3848884
+        ]
+      ]
+    },
+    {
+      "frame": 44,
+      "matches": 295,
+      "reliable": true,
+      "inliers": 215,
+      "inlier_fraction": 0.7288,
+      "hull_area_fraction": 0.3395,
+      "median_err_in_still_px": 0.904,
+      "matrix": [
+        [
+          0.6334558,
+          -0.0005443,
+          0.1631583
+        ],
+        [
+          0.0002672,
+          0.6220529,
+          0.3851084
+        ]
+      ]
+    },
+    {
+      "frame": 51,
+      "matches": 290,
+      "reliable": true,
+      "inliers": 215,
+      "inlier_fraction": 0.7414,
+      "hull_area_fraction": 0.3512,
+      "median_err_in_still_px": 0.932,
+      "matrix": [
+        [
+          0.6333281,
+          -0.000716,
+          0.1633099
+        ],
+        [
+          0.0002388,
+          0.621802,
+          0.3852603
+        ]
+      ]
+    }
+  ],
+  "median_matrix": [
+    [
+      0.6335823,
+      -0.000716,
+      0.1633099
+    ],
+    [
+      0.000472,
+      0.6222414,
+      0.3848884
+    ]
+  ],
+  "max_corner_drift_px": 1.93,
+  "reliable_samples": 5
+}

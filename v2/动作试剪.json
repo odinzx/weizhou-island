@@ -1,0 +1,45 @@
+{
+  "title": "从船到桌",
+  "subtitle": "试剪练习 · 以手的动作为线索",
+  "version": "试剪 01",
+  "fps": 24,
+  "size": [
+    720,
+    900
+  ],
+  "audio": "v2/sound/ambience.wav",
+  "shots": [
+    {
+      "file": "v2/media/W07A/W07A.mp4",
+      "name": "松手",
+      "first": 26,
+      "length": 20,
+      "crop": [
+        0.91,
+        0.5
+      ],
+      "note": "手离开船舷之前切。"
+    },
+    {
+      "file": "v2/media/W08A/W08A.mp4",
+      "name": "网落水",
+      "first": 3,
+      "length": 18,
+      "note": "接手的力量，看到网坠触水。"
+    },
+    {
+      "file": "v2/media/W14A/W14A.mp4",
+      "name": "提盖",
+      "first": 10,
+      "length": 18,
+      "step": 2,
+      "note": "手向上提，露出里面的海蟹。"
+    },
+    {
+      "file": "v2/stills/15_brocade.png",
+      "name": "上桌",
+      "length": 16,
+      "note": "先用静帧，试一试停多久能认出蟹壳。"
+    }
+  ]
+}

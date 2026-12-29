@@ -1,0 +1,13 @@
+{
+  "model": "minimax-h3",
+  "params": {
+    "duration": 5,
+    "resolution": "2K",
+    "generate_audio": false,
+    "ratio": "16:9"
+  },
+  "images": [
+    "v2/stills/01_lotus.png"
+  ],
+  "prompt": "Locked-off astronomical time lapse of sunrise. The enormous orange sun behind the lighthouse slowly glides straight upward from the first frame. Its bottom edge is still hidden by the hill at the end. Fine wisps of bright mist flow horizontally through the dark forest in the foreground like a slow river, rolling over the tree tops, and the thin strand of high cloud slides to the left across the face of the sun. Deep red sky. Atmospheric refraction, precise photographic texture. The lighthouse and the ridge remain perfectly still, sharp and unchanged. Frame is absolutely static. No camera movement, no panning, no zoom. One take. No other elements, no birds, no text."
+}

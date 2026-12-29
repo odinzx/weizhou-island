@@ -1,0 +1,43 @@
+{
+  "seconds": 24,
+  "caption": {
+    "description": "A pristine stereo effects library reel of a South China Sea island. Seven separated field recordings and precise close organic Foley sounds. Dramatic contrast between very quiet atmospheres and crisp isolated movement. Natural perspective, tiny authentic details. Sound effects only, no music, no words, no voices."
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 3.6,
+      "description": "At dawn one long low distant fishing boat horn, deep and fog-softened over perfectly calm water, fading into tiny wavelets."
+    },
+    {
+      "start": 3.6,
+      "end": 6.6,
+      "description": "Two distant seabird cries passing from the right to the left, an audible flutter of wings and a little wind."
+    },
+    {
+      "start": 6.6,
+      "end": 9.6,
+      "description": "The splash and resonant gurgle of a surge breaking round the microphone as we plunge from sea air to deep underwater, a sudden warm and filtered hush with little popping bubbles."
+    },
+    {
+      "start": 9.6,
+      "end": 12.6,
+      "description": "Close shot, detailed damp wooden fishing boat creaks when a taut rope slips past the side. Then a weighted cast net lands with a quick cascade of tiny splashes."
+    },
+    {
+      "start": 12.6,
+      "end": 15.4,
+      "description": "Single short pitched droplet ringing plink from a green leaf into a pond, followed by a woody clack and short steam hiss from a bamboo steaming basket."
+    },
+    {
+      "start": 15.4,
+      "end": 18.8,
+      "description": "The delicate crisp fizz of a broad shallow wash pulling back over fine pebbles and shells on the beach, hundreds of tiny bubbles and little rattling tinkles in stereo."
+    },
+    {
+      "start": 18.8,
+      "end": 24,
+      "description": "An almost silent bay at dawn, three very soft cautious footsteps in ankle deep still water. A small distant metal bell on a boat gives a single faint clink. Gently fade away."
+    }
+  ]
+}

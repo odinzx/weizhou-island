@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "film/plates/08_net.png"
+  ],
+  "prompt": "Overhead locked shot, one cast net falls flat on the sea. Start on impact. The weighted yellow rim of the vermilion mesh strikes the dark teal water in a quick cascading slap from left to right, throwing a thin graceful curved crown of bright white spray into the air all along the edge. Individual droplets hang, glitter and fall back, tiny concentric ripples run out over the open water. The scarlet wet mesh darkens slightly and settles under the surface, still very visible. Gravity and water resistance. The broad curved outline remains in place, no change of scale. High speed film, single take, no cuts, tripod static, no new objects."
+}

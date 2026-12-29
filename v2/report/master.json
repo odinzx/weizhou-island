@@ -1,0 +1,41 @@
+{
+  "涠洲岛.mov": {
+    "profile": "HQ",
+    "frames": 576,
+    "pix_fmt": "yuv422p10le",
+    "bytes": 564787533
+  },
+  "涠洲岛-无字版.mov": {
+    "profile": "HQ",
+    "frames": 576,
+    "pix_fmt": "yuv422p10le",
+    "bytes": 564797408
+  },
+  "弧线字幕.mov": {
+    "profile": "4444",
+    "frames": 576,
+    "pix_fmt": "yuva444p12le",
+    "bytes": 80227129
+  },
+  "recombined_video": {
+    "frames": 576,
+    "no_title_identical": 288,
+    "min_psnr": 53.78,
+    "titling_median_psnr": 57.675
+  },
+  "mix": {
+    "channels": 2,
+    "samples": 1152000,
+    "rate": 48000,
+    "max_delta_from_stems": 2.384185791015625e-07
+  },
+  "timeline": {
+    "version": "1.10",
+    "file_links": 5,
+    "edits": 36,
+    "overlay_segments": 21,
+    "stems": 3,
+    "apple_dtd_checked": true,
+    "tested_in_nle": false
+  }
+}

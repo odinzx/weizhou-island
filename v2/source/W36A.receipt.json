@@ -1,0 +1,9 @@
+{
+  "take": "W36A",
+  "model_id": "minimax-h3",
+  "status": "succeeded",
+  "usage": {
+    "points_consumed": 144
+  },
+  "sha256": "980dff65ec82acd61465efa7301d977da517c4453aae6f7e01eecc2524eebe09"
+}

@@ -1,0 +1,15 @@
+W07   /   松开船舷  ·  V2
+
+切入时手仍压着船舷，随后松开。取手离开画面之前的一段，让下一次撒网接住这股力。
+
+W07A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 33–45，步长 1，入片 13 帧
+
+动作提示词
+Inside a small moving fishing boat. Locked camera rigidly attached to the bow. A chop hits the bow, which stays fixed in frame as the dark choppy sea rushes past and sparkles with sunlight. The old fisherman's hand tightens once on the chipped red painted gunwale, then decisively LETS GO: fingers uncurl and the entire hand withdraws up and out of frame to the RIGHT. A fine splash of salt spray flies in from the left. Honest documentary realism, shallow depth of field on the textured weathered skin and wood. Single real-time gesture. No camera movement, no zoom, no cut, no additional hands.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 2048 x 1152. A carefully art-directed frame for a poetic fine-art travel film about Weizhou, Guangxi, China. We are sitting inside the bow of a little, weathered wooden fishing sampan off Beihai and looking directly toward the open sea. Intimate 50mm. Lower half of the frame, one broad arch of the gunwale of the round-ended bow runs from left edge, up to dead center of the picture, down to right edge; a worn sun bleached cinnabar RED painted wooden rim about two inches thick, layers of paint peeling back to ochre wood. Inside at the bottom are brilliant deep turquoise blue painted wooden planks and ribs, a coil of coir rope slumped into lower left corner. A single salt-weathered tanned hand of a fisherman in an indigo work jacket enters from upper RIGHT side, reaches over and grips the right end of the red rim. Beautiful visceral weathered knuckles, clean anatomy. Everything above the curved rim is just deep defocused bottle green seawater reflecting silver sparkles of strong sunlight. Directly centered, simple, no motors, masts, clouds, horizon, people elsewhere, boats elsewhere, or lettering. Surface salt, lived-in Chinese fishing culture. Photographic, shot on a real lens, artful composition, a tangible sense of scale. Rich elemental colors, controlled highlights, subtle 35mm color-negative texture, lively shadows. No typography or text of any kind, no logos, no borders, no watermark, no letterboxing, no collage, no artificially drawn arcs.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

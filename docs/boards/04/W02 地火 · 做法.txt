@@ -1,0 +1,15 @@
+W02   /   熔岩 · 地火  ·  V2
+
+黑色熔壳要先开裂，再看见下面发亮的熔体。取拱起的开头，避开后段铺满全屏的橙色。
+
+W02A   入选   /   Kling 4.5 Preview   /   3 秒   1080p   136 积分
+1916 × 1080   73 帧   24 fps
+源帧 5–29，步长 1，入片 25 帧
+
+动作提示词
+Locked-off 100mm macro. Pressurized molten lava slowly swells, splits the brittle black crust apart along one central vein and wells up bright orange, flowing heavily toward camera in folds, ending with glowing edges on the cracked crust. Preserve the skyline. Silent.
+
+首帧提示词（最后一次制图或修图的原文，续做可直接沿用配套 PNG）
+Create a single ultra-wide horizontal 16:9 full-bleed photographic movie still, 2048 x 1152. A carefully art-directed frame for a poetic fine-art travel film about Weizhou, Guangxi, China. A rare, very close telephoto nature photograph looking across the top of an ancient new lobe of pāhoehoe lava as it cools. A single broad low rounded surface of glowing molten orange-red basalt, entering from bottom, its shallow curved upper skyline spans the entire width like a horizon with the highest point in the center halfway down the frame and at the edges 68% down. The cooled black crust is a sinuous, braided, folded, ropy glass texture like black silk, with hot brilliant orange-yellow veins of flowing liquid visible between dark charcoal folds, a razor thin rim of amber incandescence against the empty sooty black smoky upper half. Stark, minimal, tactile, visceral. Very few rising embers if any. No cone, no sphere, no sun, no distant landscape, no sky, no fire fountains, no flames, no big plumes. Captured through a 200mm macro lens, physically credible igneous geology, could be abstract textile. Photographic, shot on a real lens, artful composition, a tangible sense of scale. Rich elemental colors, controlled highlights, subtle 35mm color-negative texture, lively shadows. No typography or text of any kind, no logos, no borders, no watermark, no letterboxing, no collage, no artificially drawn arcs.
+
+源帧从 0 开始，首尾均含。生成时关闭配音，原片节点只保留画面。下一次试镜另起编号，记录改动和实际消耗。

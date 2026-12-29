@@ -1,0 +1,12 @@
+{
+  "model": "kling-v4.5-preview",
+  "params": {
+    "duration": 3,
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "images": [
+    "v2/stills/20_shell.png"
+  ],
+  "prompt": "An outgoing wave reveals a single peach fan shell resting in the sand. Locked macro camera, overhead. FROM THE FIRST FRAME the swash drains rapidly back down toward the bottom edge of frame, leaving the shell behind. The foamy leading edge breaks into lace and slides down over the ridges of the motionless shell, then off the bottom of the frame. Tiny rivulets stream down the glossy ridges, bubbles pop one by one and water soaks into the darkening sand. Hard warm grazing sunlight dances through the receding water. The shell is deeply embedded in the wet sand, stays absolutely stationary and keeps its shape. Camera is rock steady. One take, no zoom."
+}

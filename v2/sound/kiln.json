@@ -1,0 +1,49 @@
+{
+  "seconds": 24,
+  "caption": {
+    "description": "Original instrumental score for a 24 second film about a Chinese volcanic island born from fire. Deep, taut, fluid, propulsive. One unforgettable short rising motif from a bamboo xiao flute echoed by a very tactile Chinese pipa and deep bass strings in a resonant room. Moving at 116 BPM, accelerating to 134 BPM by 18 seconds. Sparse beginning with precise attacks, faster and more urgent every bar. At precisely twenty seconds all the busy instruments stop together with a single big low resonant gong and leave space for air. Natural room tails and silence by second 24. No voice, no words, no sound effects. A dynamic, intimate, audiophile studio recording.",
+    "genres": [
+      "contemporary Chinese",
+      "film score"
+    ],
+    "instruments": [
+      "xiao",
+      "pipa",
+      "low strings",
+      "distant bronze gong",
+      "Chinese barrel drum"
+    ]
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 2.25,
+      "description": "One low and distant struck bass note blooms out of silence, breath and space."
+    },
+    {
+      "start": 2.25,
+      "end": 6.5,
+      "description": "Four emphatic, evenly spaced wooden plucks with a firm deep drum under each and a flute inhaling across them."
+    },
+    {
+      "start": 6.5,
+      "end": 11.6,
+      "description": "Bright syncopated pipa answers a piercing, rising bamboo flute question, building speed."
+    },
+    {
+      "start": 11.6,
+      "end": 15.6,
+      "description": "A breath then a spreading wave of bowed bass strings and rapidly plucked pipa with the flute soaring overhead."
+    },
+    {
+      "start": 15.6,
+      "end": 20,
+      "description": "Tight percussive accelerando to a thrilling roll on a Chinese drum, fast pipa tremolo, one clear surging melody."
+    },
+    {
+      "start": 20,
+      "end": 24,
+      "description": "All playing stops on the downbeat, leaving the low strike and its long bare natural decay into silence."
+    }
+  ]
+}

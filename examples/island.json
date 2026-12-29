@@ -1,0 +1,42 @@
+{
+  "title": "一座岛的来处",
+  "subtitle": "练习 · 先看轮廓，再看动作",
+  "version": "试剪 01",
+  "fps": 24,
+  "size": [
+    960,
+    540
+  ],
+  "audio": "examples/surf.wav",
+  "guide": 0.505,
+  "shots": [
+    {
+      "file": "showcase/film.mp4",
+      "name": "日出",
+      "first": 18,
+      "length": 20,
+      "note": "保留一小段晨雾给灯塔。"
+    },
+    {
+      "file": "showcase/film.mp4",
+      "name": "地火",
+      "first": 60,
+      "length": 18,
+      "note": "让熔岩在同一高度亮起来。"
+    },
+    {
+      "file": "showcase/film.mp4",
+      "name": "浪花",
+      "first": 84,
+      "length": 18,
+      "note": "保留浪花上升的过程。"
+    },
+    {
+      "file": "showcase/film.mp4",
+      "name": "换气",
+      "first": 134,
+      "length": 16,
+      "note": "把海浪的水膜接到鲸背。"
+    }
+  ]
+}
