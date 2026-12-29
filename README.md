@@ -66,3 +66,8 @@ python3 tools/project.py init ../my-film
 - 首次仓库发布为 **v1.0.0**，收录影片 **V1 与 V2**。Git 副本和 GitHub 自动生成的 Source code 压缩包都只含轻量媒体。需要离线重建请选择 [weizhou-project.zip](https://github.com/odinzx/weizhou-island/releases/download/v1.0.0/weizhou-project.zip)。
 
 [在线放映页源码](site/README.md) · [复现与校验](docs/REBUILD.md) · [版本记录](CHANGELOG.md) · [贡献](CONTRIBUTING.md) · [许可和署名](MEDIA.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="site/studio.svg">
+  <img src="site/studio-ink.svg" width="166" alt="KARMA AI STUDIO">
+</picture>

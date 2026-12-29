@@ -16,9 +16,18 @@ def build(dest, master):
             "Expected the published V2 sound film. Omit --master for a 720p-only build.",
         )
     dest.mkdir(exist_ok=False, parents=True)
-    for name in ("index.html", "mark.svg", "screen.css", "screen.js", "thumbs.jpg"):
+    for name in (
+        "index.html",
+        "mark.svg",
+        "touch-icon.png",
+        "studio.svg",
+        "studio-small.svg",
+        "screen.css",
+        "screen.js",
+        "thumbs.jpg",
+    ):
         shutil.copyfile(ROOT / "site" / name, dest / name)
-    for name in ("film.mp4", "cover.jpg", "shots.jpg"):
+    for name in ("film.mp4", "cover.jpg", "shots.jpg", "share.jpg"):
         shutil.copyfile(ROOT / "showcase" / name, dest / name)
     for name in ("LICENSE", "MEDIA.md"):
         shutil.copyfile(ROOT / name, dest / name)

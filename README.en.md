@@ -43,3 +43,8 @@ zsh v2/verify.sh
 The edit uses zero-based, end-exclusive timeline intervals at 24 fps. Source selections include both endpoints. S05 uses source frames 19–69 in steps of two, so the dorsal fin still lines up with the woodcut boat at the cut. S14 and S15 use consecutive sections of one take for a lid and a plume of steam. Across 36 shots, 10 of 11 generated takes were used, with 1,528 credits recorded. No generation, account or network is needed to work from the assets. Documentation and review UI are primarily in Chinese. The shot catalog includes the original prompts.
 
 [MIT](LICENSE) covers code, documentation, prompts and templates. The supplied audiovisual assets use [CC BY-NC 4.0](MEDIA.md) to the extent of our rights. [Machine-readable project map](project.json) · [Shot data](v2/镜头档案.json) · [Methods](docs/PROCESS.md) · [Contributing](CONTRIBUTING.md).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="site/studio.svg">
+  <img src="site/studio-ink.svg" width="166" alt="KARMA AI STUDIO">
+</picture>

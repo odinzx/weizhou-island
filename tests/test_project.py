@@ -11,6 +11,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from urllib.parse import unquote
+from xml.etree import ElementTree
 
 from tools import build_showcase, project, shot_notes
 from workflow import musein_budget
@@ -72,6 +73,14 @@ class CatalogTests(unittest.TestCase):
             self.assertNotIn("workspace/", data)
             self.assertNotIn("project", book)
             self.assertTrue((out / ".nojekyll").is_file())
+            html = (out / "index.html").read_text(encoding="utf8")
+            for asset in ("mark.svg", "touch-icon.png", "studio.svg", "studio-small.svg"):
+                self.assertIn(asset, html)
+                self.assertEqual(project.digest(out / asset), project.digest(ROOT / "site" / asset))
+            self.assertIn('href="share.jpg"', html)
+            self.assertEqual(
+                project.digest(out / "share.jpg"), project.digest(ROOT / "showcase/share.jpg")
+            )
             self.assertLess(
                 (out / "thumbs.jpg").stat().st_size, (out / "shots.jpg").stat().st_size // 4
             )
@@ -83,6 +92,25 @@ class CatalogTests(unittest.TestCase):
             )
             self.assertFalse((out / "film-1080.mp4").exists())
             self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
+
+    def test_studio_lockups(self):
+        site = ROOT / "site"
+        icon = ElementTree.parse(site / "mark.svg").getroot()
+        seal = [ElementTree.tostring(el).strip() for el in list(icon)[1:]]
+        for name in ("studio.svg", "studio-small.svg", "studio-ink.svg"):
+            with self.subTest(name=name):
+                logo = ElementTree.parse(site / name).getroot()
+                self.assertEqual(logo.get("aria-label"), "KARMA AI STUDIO")
+                self.assertEqual(
+                    [ElementTree.tostring(el).strip() for el in logo.find("*[@id='seal']")], seal
+                )
+                self.assertEqual(len(logo.find("*[@id='wordmark']")), 2)
+                self.assertIsNone(logo.find(".//{*}text"))
+        self.assertIn('src="studio.svg"', (site / "share.html").read_text(encoding="utf8"))
+        for doc in ("README.md", "README.en.md"):
+            body = (ROOT / doc).read_text(encoding="utf8")
+            self.assertIn('srcset="site/studio.svg"', body)
+            self.assertIn('src="site/studio-ink.svg"', body)
 
     def test_public_records_only(self):
         receipt_files = sorted((ROOT / "v2/source").glob("*.receipt.json"))
