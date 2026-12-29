@@ -12,3 +12,11 @@ python3 -m http.server --bind 127.0.0.1 --directory out/site 8000
 ```
 
 在浏览器中访问本机 8000 端口。在线页面按镜头分享，离线批注和对比审片请用[工程自带的审片台](../docs/REBUILD.md)。生成目录独立于个人工作区，只有放映资源、数据、署名与网页代码。
+
+首次加载使用随源码提供的 `site/thumbs.jpg`。打开单镜手记时再请求原尺寸分镜图。脚本不可用时，浏览器保留原生播放控件。页尾的「工作流包」可直接下载四镜练习。
+
+如需更换分镜图，先保留六行六列和原间距，用下列命令生成半尺寸的索引图，再核对 `showcase/checksums.json` 中两张图的 SHA-256。常规构建无需执行这一步。
+
+```sh
+ffmpeg -i showcase/shots.jpg -vf scale=1450:820:flags=lanczos -q:v 6 -frames:v 1 -update 1 site/thumbs.jpg
+```

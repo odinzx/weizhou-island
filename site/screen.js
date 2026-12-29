@@ -269,11 +269,11 @@ video.addEventListener('seeked', () => {
 });
 function failure() {
   waiting(false);
+  const resume = restorePlay || !video.paused;
   restorePlay = false;
   if (high) {
-    const resume = restorePlay || !video.paused;
     loadSource(false);
-    if (resume) play();
+    if (resume && video.paused) play();
     flash('高清暂不可用，已切回 720p');
   } else $('fault').hidden = false;
 }
@@ -448,8 +448,9 @@ shots.forEach((s, i) => {
 window.addEventListener('hashchange', () => {
   if (locationShot() >= 0) pick(locationShot(), true);
 });
-video.controls = false;
 sound();
 controls();
+document.documentElement.classList.add('interactive');
+video.controls = false;
 if (video.error) failure();
 if (locationShot() >= 0) pick(locationShot());

@@ -72,6 +72,12 @@ class CatalogTests(unittest.TestCase):
             self.assertNotIn("workspace/", data)
             self.assertNotIn("project", book)
             self.assertTrue((out / ".nojekyll").is_file())
+            self.assertLess(
+                (out / "thumbs.jpg").stat().st_size, (out / "shots.jpg").stat().st_size // 4
+            )
+            self.assertEqual(
+                project.digest(out / "thumbs.jpg"), project.digest(ROOT / "site/thumbs.jpg")
+            )
             self.assertEqual(
                 project.digest(out / "film.mp4"), project.digest(ROOT / "showcase/film.mp4")
             )

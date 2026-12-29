@@ -22,10 +22,11 @@
     />
     <title>涠洲岛｜火山留下一湾海 · Karma AI Studio</title>
     <link rel="icon" type="image/svg+xml" href="mark.svg" />
-    <link rel="stylesheet" href="screen.css" />
-    <link rel="preload" as="image" href="cover.jpg" />
+    <link rel="preload" as="image" href="cover.jpg" fetchpriority="high" />
+    <link rel="preload" as="image" href="thumbs.jpg" />
+    <link rel="stylesheet" href="screen.css?v=2" />
     <script src="shots.js" defer></script>
-    <script src="screen.js" defer></script>
+    <script src="screen.js?v=2" defer></script>
   </head>
   <body>
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="defs">
@@ -209,10 +210,15 @@
         </div>
         <div class="links">
           <a
+            href="https://github.com/odinzx/weizhou-island/releases/download/v1.0.0/weizhou-workflow.zip"
+            title="下载工作流包与四镜练习，约 30 MiB"
+            >工作流包 ↓</a
+          >
+          <a
             href="https://github.com/odinzx/weizhou-island/releases/tag/v1.0.0"
             target="_blank"
             rel="noopener"
-            >素材与工作流 <svg><use href="#i-out" /></svg></a
+            >全部素材 <svg><use href="#i-out" /></svg></a
           ><a
             href="https://github.com/odinzx/weizhou-island/blob/main/AGENTS.md"
             target="_blank"
